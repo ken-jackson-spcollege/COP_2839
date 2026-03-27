@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "VBxguzJ/3dne5ACfOB5DtMNMb1CpvGryToLQV7U7X3s=",
+  "Source": "FutureValue_2_2",
+  "BasePath": "_content/FutureValue_2_2",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "FutureValue_2_2\\wwwroot",
+      "Source": "FutureValue_2_2",
+      "ContentRoot": "E:\\VS22-workspace\\COP2839\\FutureValue_2_2\\wwwroot\\",
+      "BasePath": "_content/FutureValue_2_2",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\VS22-workspace\\COP2839\\FutureValue_2_2\\wwwroot\\css\\site.css",
+      "SourceId": "FutureValue_2_2",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\VS22-workspace\\COP2839\\FutureValue_2_2\\wwwroot\\",
+      "BasePath": "_content/FutureValue_2_2",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tliixh6d7x",
+      "Integrity": "T4yRSP8NIom0or954APrz8znBytPH6IeKCqaG6WZgmM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "E:\\VS22-workspace\\COP2839\\FutureValue_2_2\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"T4yRSP8NIom0or954APrz8znBytPH6IeKCqaG6WZgmM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 27 Mar 2026 00:43:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-T4yRSP8NIom0or954APrz8znBytPH6IeKCqaG6WZgmM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.tliixh6d7x.css",
+      "AssetFile": "E:\\VS22-workspace\\COP2839\\FutureValue_2_2\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"T4yRSP8NIom0or954APrz8znBytPH6IeKCqaG6WZgmM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 27 Mar 2026 00:43:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tliixh6d7x"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-T4yRSP8NIom0or954APrz8znBytPH6IeKCqaG6WZgmM="
+        }
+      ]
+    }
+  ]
+}
