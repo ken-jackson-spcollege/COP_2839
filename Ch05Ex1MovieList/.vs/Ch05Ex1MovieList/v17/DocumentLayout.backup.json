@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch05ex1movielist\\movielist\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|solutionrelative:movielist\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch05ex1movielist\\movielist\\movielist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|solutionrelative:movielist\\movielist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch05ex1movielist\\movielist\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A42F164-48DA-477E-877D-A18316FC3230}|MovieList\\MovieList.csproj|solutionrelative:movielist\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "MovieList\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\Models\\Movie.cs",
+              "RelativeToolTip": "MovieList\\Models\\Movie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:24:12.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MovieList\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MovieList\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-11T19:18:30.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieList",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\MovieList.csproj",
+              "RelativeDocumentMoniker": "MovieList\\MovieList.csproj",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch05Ex1MovieList\\MovieList\\MovieList.csproj",
+              "RelativeToolTip": "MovieList\\MovieList.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T19:16:11.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
