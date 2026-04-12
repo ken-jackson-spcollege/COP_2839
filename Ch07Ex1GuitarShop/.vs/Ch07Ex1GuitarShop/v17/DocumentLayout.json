@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\areas\\admin\\views\\category\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\areas\\admin\\views\\category\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\areas\\admin\\views\\product\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\areas\\admin\\views\\product\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddUpdate.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
+              "RelativeDocumentMoniker": "GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
+              "RelativeToolTip": "GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T19:50:11.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddUpdate.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
+              "RelativeDocumentMoniker": "GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
+              "RelativeToolTip": "GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T19:49:28.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_MainLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
+              "RelativeDocumentMoniker": "GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
+              "RelativeToolTip": "GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T19:41:02.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Home\\ContactUs.cshtml",
+              "RelativeDocumentMoniker": "GuitarShop\\Views\\Home\\ContactUs.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Home\\ContactUs.cshtml",
+              "RelativeToolTip": "GuitarShop\\Views\\Home\\ContactUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T19:39:32.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GuitarShop\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GuitarShop\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:37:47.064Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
