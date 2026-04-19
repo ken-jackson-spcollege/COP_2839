@@ -3,6 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\guitarshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\guitarshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch07ex1guitarshop\\guitarshop\\areas\\admin\\views\\category\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0F064A17-B51F-4BF6-A7C5-A57DF57D61A5}|GuitarShop\\GuitarShop.csproj|solutionrelative:guitarshop\\areas\\admin\\views\\category\\addupdate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -30,24 +40,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAjwKoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-19T19:46:13.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.203\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAjwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-19T19:45:53.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GuitarShop",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\GuitarShop.csproj",
+              "RelativeDocumentMoniker": "GuitarShop\\GuitarShop.csproj",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\GuitarShop.csproj",
+              "RelativeToolTip": "GuitarShop\\GuitarShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T19:45:29.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "AddUpdate.cshtml",
               "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
               "RelativeDocumentMoniker": "GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
               "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
               "RelativeToolTip": "GuitarShop\\Areas\\Admin\\Views\\Category\\AddUpdate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-12T19:50:11.555Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "AddUpdate.cshtml",
               "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
               "RelativeDocumentMoniker": "GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
@@ -55,12 +104,11 @@
               "RelativeToolTip": "GuitarShop\\Areas\\Admin\\Views\\Product\\AddUpdate.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-12T19:49:28.103Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T19:49:28.103Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "_MainLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
               "RelativeDocumentMoniker": "GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
@@ -68,12 +116,11 @@
               "RelativeToolTip": "GuitarShop\\Views\\Shared\\_MainLayout.cshtml",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-12T19:41:02.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T19:41:02.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "ContactUs.cshtml",
               "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Views\\Home\\ContactUs.cshtml",
               "RelativeDocumentMoniker": "GuitarShop\\Views\\Home\\ContactUs.cshtml",
@@ -81,12 +128,11 @@
               "RelativeToolTip": "GuitarShop\\Views\\Home\\ContactUs.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-12T19:39:32.492Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T19:39:32.492Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch07Ex1GuitarShop\\GuitarShop\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "GuitarShop\\Controllers\\HomeController.cs",
@@ -94,8 +140,7 @@
               "RelativeToolTip": "GuitarShop\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-12T19:37:47.064Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T19:37:47.064Z"
             }
           ]
         }
