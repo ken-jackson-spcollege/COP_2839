@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\wwwroot\\data\\books.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\wwwroot\\data\\books.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\views\\book\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\views\\book\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\utilities\\xmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\utilities\\xmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\models\\domainmodels\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\domainmodels\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|c:\\users\\ken-pc\\source\\repos\\cop_2839\\ch13ex1bookstore\\bookstore\\models\\viewmodels\\booklistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82C6BC1-F943-4571-BC10-123FD68648B9}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\viewmodels\\booklistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Bookstore\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:12:48.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "XmlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Utilities\\XmlHelper.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Utilities\\XmlHelper.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Utilities\\XmlHelper.cs",
+              "RelativeToolTip": "Bookstore\\Utilities\\XmlHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:00:24.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Program.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Program.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Program.cs",
+              "RelativeToolTip": "Bookstore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:58:29.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Bookstore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Bookstore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFgAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T17:49:00.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Bookstore\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Bookstore\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T17:48:54.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Bookstore\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Bookstore\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T17:48:50.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bookstore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bookstore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T17:48:37.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Models\\DomainModels\\Book.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\DomainModels\\Book.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Models\\DomainModels\\Book.cs",
+              "RelativeToolTip": "Bookstore\\Models\\DomainModels\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:33:47.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Book\\List.cshtml",
+              "RelativeDocumentMoniker": "Bookstore\\Views\\Book\\List.cshtml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Views\\Book\\List.cshtml",
+              "RelativeToolTip": "Bookstore\\Views\\Book\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T17:15:54.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Bookstore\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:05:39.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "books.xml",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\wwwroot\\data\\books.xml",
+              "RelativeDocumentMoniker": "Bookstore\\wwwroot\\data\\books.xml",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\wwwroot\\data\\books.xml",
+              "RelativeToolTip": "Bookstore\\wwwroot\\data\\books.xml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-03T18:14:18.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Models\\ViewModels\\BookListViewModel.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\ViewModels\\BookListViewModel.cs",
+              "ToolTip": "C:\\Users\\Ken-PC\\source\\repos\\COP_2839\\Ch13Ex1Bookstore\\Bookstore\\Models\\ViewModels\\BookListViewModel.cs",
+              "RelativeToolTip": "Bookstore\\Models\\ViewModels\\BookListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:02:52.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
